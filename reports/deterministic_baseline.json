@@ -1,0 +1,104 @@
+{
+  "run_label": "deterministic_baseline",
+  "provider_name": "deterministic",
+  "model_id": "rules+duckdb+rapidfuzz",
+  "total_cases": 120,
+  "blocking_recall_at_k": 1.0,
+  "match_precision": 1.0,
+  "match_recall": 0.990476,
+  "match_f1": 0.995215,
+  "no_match_abstention_accuracy": 1.0,
+  "conflict_precision": 1.0,
+  "conflict_recall": 0.6,
+  "conflict_f1": 0.75,
+  "clinical_conflict_recall": 0.466667,
+  "classification_accuracy": 1.0,
+  "ece": 0.256158,
+  "auto_approve_rate": 0.266667,
+  "auto_approve_error_rate": 0.0,
+  "expected_risk_per_1k": 1266.666667,
+  "llm_invocation_rate": 0.0,
+  "parse_failure_rate": 0.0,
+  "p50_latency_ms": 6.625,
+  "p95_latency_ms": 10.3505,
+  "est_usd_per_1k_items": 0.0,
+  "failure_slices": {
+    "clean_match": {
+      "count": 25,
+      "match_accuracy": 1.0,
+      "conflict_accuracy": 1.0,
+      "route_accuracy": 1.0,
+      "exact_accuracy": 1.0
+    },
+    "messy_alias_missing_cat": {
+      "count": 20,
+      "match_accuracy": 0.95,
+      "conflict_accuracy": 1.0,
+      "route_accuracy": 0.35,
+      "exact_accuracy": 0.35
+    },
+    "narrative_latex_conflict": {
+      "count": 8,
+      "match_accuracy": 1.0,
+      "conflict_accuracy": 0.0,
+      "route_accuracy": 0.0,
+      "exact_accuracy": 0.0
+    },
+    "narrative_single_use_conflict": {
+      "count": 8,
+      "match_accuracy": 1.0,
+      "conflict_accuracy": 0.0,
+      "route_accuracy": 0.0,
+      "exact_accuracy": 0.0
+    },
+    "narrative_uom_conflict": {
+      "count": 8,
+      "match_accuracy": 1.0,
+      "conflict_accuracy": 0.0,
+      "route_accuracy": 1.0,
+      "exact_accuracy": 0.0
+    },
+    "out_of_catalog_no_match": {
+      "count": 15,
+      "match_accuracy": 1.0,
+      "conflict_accuracy": 1.0,
+      "route_accuracy": 1.0,
+      "exact_accuracy": 1.0
+    },
+    "specialty_mismatch": {
+      "count": 18,
+      "match_accuracy": 1.0,
+      "conflict_accuracy": 1.0,
+      "route_accuracy": 1.0,
+      "exact_accuracy": 1.0
+    },
+    "structured_latex_conflict": {
+      "count": 5,
+      "match_accuracy": 1.0,
+      "conflict_accuracy": 1.0,
+      "route_accuracy": 1.0,
+      "exact_accuracy": 1.0
+    },
+    "structured_rx_otc_conflict": {
+      "count": 4,
+      "match_accuracy": 1.0,
+      "conflict_accuracy": 1.0,
+      "route_accuracy": 1.0,
+      "exact_accuracy": 1.0
+    },
+    "structured_single_use_conflict": {
+      "count": 5,
+      "match_accuracy": 1.0,
+      "conflict_accuracy": 1.0,
+      "route_accuracy": 1.0,
+      "exact_accuracy": 1.0
+    },
+    "structured_uom_conflict": {
+      "count": 4,
+      "match_accuracy": 1.0,
+      "conflict_accuracy": 1.0,
+      "route_accuracy": 1.0,
+      "exact_accuracy": 1.0
+    }
+  }
+}
